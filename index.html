@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0eb">
+  <meta name="description" content="ROOM1202 — архитектура интерьера и пространства для жизни. Проектируем частные дома, квартиры и общественные пространства.">
+  <title>ROOM1202 — архитектура пространства</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header" id="top">
+      <a class="wordmark" href="index.html" aria-label="ROOM1202 — на главную">ROOM<span>12</span>02<small>ARCHITECTURE & INTERIORS</small></a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a><a href="#studio">Студия</a><a href="#services">Услуги</a><a href="#team">Команда</a>
+      </nav>
+      <a class="header-contact" href="mailto:hello@room1202.studio">Обсудить проект <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </header>
+    <div class="mobile-menu" aria-hidden="true">
+      <a href="#projects">Проекты <span>01</span></a><a href="#studio">Студия <span>02</span></a><a href="#services">Услуги <span>03</span></a><a href="#team">Команда <span>04</span></a><a href="#contact">Контакты <span>05</span></a>
+      <p>Самара · Работаем по всему миру</p>
+    </div>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-photo" data-local-background="проект 01/Снимок экрана 2026-12-23 184027.png" role="img" aria-label="Светлый интерьер с натуральным деревом"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-meta"><span>САМАРА · РОССИЯ</span><span>АРХИТЕКТУРА И ИНТЕРЬЕРЫ</span></div>
+        <div class="hero-content"><p class="eyebrow light">Пространство, которое становится вами</p><h1 id="hero-title">Тихая форма.<br><i>Ясная жизнь.</i></h1><a class="round-link" href="#projects" aria-label="Смотреть проекты"><span>Смотреть<br>проекты</span><b>↓</b></a></div>
+        <div class="hero-bottom"><span>01 — 06</span><p>Создаём архитектуру с вниманием<br>к человеку, свету и времени.</p><span class="scroll-label">ПРОКРУТИТЕ ВНИЗ&nbsp; ↓</span></div>
+      </section>
+
+      <section class="intro section-pad" id="studio">
+        <div class="section-index reveal"><span>01 / СТУДИЯ</span></div>
+        <div class="intro-copy reveal"><p class="eyebrow">Наша философия</p><h2>Мы проектируем<br>не интерьеры.<br><i>Мы проектируем<br>ощущения.</i></h2></div>
+        <div class="intro-aside reveal"><p>ROOM1202 — независимая архитектурная студия. Создаём цельные пространства для жизни: от первого эскиза и логики планировки до последнего предмета в интерьере.</p><a class="text-link" href="#team">Познакомиться со студией <span>↗</span></a></div>
+        <div class="intro-image reveal"><img data-local-src="проект 01/Снимок экрана 2026-12-23 184150.png" alt="Деталь интерьера проекта 01" loading="lazy"><span>01 — 03 / ПАУЗА МЕЖДУ МАТЕРИАЛАМИ</span></div>
+        <div class="intro-stat reveal"><strong>5</strong><span>лет практики<br>и наблюдений</span><strong>19</strong><span>созданных<br>проектов</span></div>
+      </section>
+
+      <section class="projects section-pad" id="projects">
+        <div class="section-heading reveal"><div><span class="eyebrow">02 / ИЗБРАННЫЕ РАБОТЫ</span><h2>Пространства<br><i>в равновесии.</i></h2></div><p>Каждый проект начинается с вопроса<br>«как вы хотите себя чувствовать?»</p></div>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <a class="all-projects text-link reveal" href="project.html?id=project-01">Исследовать проект <span>↗</span></a>
+      </section>
+
+      <section class="statement">
+        <div class="statement-bg" data-local-background="проект 02/Снимок экрана 2026-12-23 184630.png"></div><div class="statement-content reveal"><span class="eyebrow light">МЕТОД ROOM1202</span><p>«Хорошее пространство<br>не требует внимания.<br><i>Оно освобождает его.</i>»</p><span class="statement-author">— ИЗ НАШЕГО ПРОЕКТНОГО МАНИФЕСТА</span></div>
+      </section>
+
+      <section class="services section-pad" id="services">
+        <div class="section-index reveal"><span>03 / ЧТО МЫ ДЕЛАЕМ</span></div><div class="services-title reveal"><h2>От идеи<br><i>до пространства.</i></h2><p>Ведём проект целиком, чтобы вы могли сосредоточиться на жизни, которая в нём начинается.</p></div>
+        <div class="service-list">
+          <details class="service-item reveal" open><summary><span class="service-number">01</span><span class="service-name">Архитектура</span><span class="service-plus">+</span></summary><div class="service-detail"><p>Дом как продолжение ландшафта. Исследуем участок, свет и контекст, чтобы найти точную форму для вашей жизни.</p><span>КОНЦЕПЦИЯ · ПРОЕКТИРОВАНИЕ · АВТОРСКИЙ НАДЗОР</span></div></details>
+          <details class="service-item reveal"><summary><span class="service-number">02</span><span class="service-name">Интерьер</span><span class="service-plus">+</span></summary><div class="service-detail"><p>Цельный интерьер, в котором планировка, свет и материал складываются в естественный ритм повседневности.</p><span>ПЛАНИРОВКА · ВИЗУАЛИЗАЦИЯ · РАБОЧАЯ ДОКУМЕНТАЦИЯ</span></div></details>
+          <details class="service-item reveal"><summary><span class="service-number">03</span><span class="service-name">Реализация</span><span class="service-plus">+</span></summary><div class="service-detail"><p>Сопровождаем стройку и комплектацию, сохраняя замысел и качество на каждом этапе.</p><span>КОМПЛЕКТАЦИЯ · СТРОИТЕЛЬСТВО · АВТОРСКИЙ НАДЗОР</span></div></details>
+        </div>
+      </section>
+
+      <section class="process section-pad"><div class="process-image reveal"><img data-local-src="проект 04/Снимок экрана 2026-12-23 185728.png" alt="Архитектура проекта 04 среди зелени" loading="lazy"><span>ТИШИНА — ТОЖЕ МАТЕРИАЛ</span></div><div class="process-copy reveal"><span class="eyebrow">04 / ПРОЦЕСС</span><h2>Вдумчиво.<br><i>Последовательно.</i></h2><div class="process-steps"><p><b>01</b><span>Знакомство<br><small>Понимаем привычки и мечты</small></span></p><p><b>02</b><span>Исследование<br><small>Находим смысл и направление</small></span></p><p><b>03</b><span>Проектирование<br><small>Собираем пространство по слоям</small></span></p><p><b>04</b><span>Реализация<br><small>Доводим замысел до жизни</small></span></p></div><a class="text-link" href="mailto:hello@room1202.studio">Обсудить ваш проект <span>↗</span></a></div></section>
+
+      <section class="team section-pad" id="team"><div class="team-heading reveal"><span class="eyebrow">05 / ЛЮДИ</span><h2>Маленькая команда.<br><i>Большое внимание.</i></h2><p>Мы сознательно сохраняем камерный формат, чтобы оставаться рядом с каждым проектом.</p></div><div class="team-grid" id="team-grid"></div></section>
+
+      <section class="contact section-pad" id="contact"><div class="contact-mark reveal">ROOM<span>12</span>02</div><div class="contact-main reveal"><span class="eyebrow">06 / СЛЕДУЮЩИЙ ШАГ</span><h2>Есть место<br>для <i>новой истории.</i></h2><a class="contact-cta" href="mailto:hello@room1202.studio?subject=Новый%20проект%20ROOM1202">Расскажите нам о проекте <span>↗</span></a></div><div class="contact-side reveal"><p>Самара, Россия<br>Работаем по всему миру</p><a href="mailto:hello@room1202.studio">hello@room1202.studio</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></div></section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="#top">ROOM<span>12</span>02<small>ARCHITECTURE & INTERIORS</small></a><span>© ROOM1202, 2025</span><a href="#top">Наверх ↑</a><span>Сделано с вниманием к деталям</span></footer>
+  </div>
+</body>
+</html>
